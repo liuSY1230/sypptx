@@ -1,0 +1,7 @@
+{
+  "name": "Synthetix AI PPT Architect",
+  "description": "A high-end AI-powered presentation generation tool featuring glassmorphism design, structural logic editing, and 3D real-time previews.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

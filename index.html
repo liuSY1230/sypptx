@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Synthetix AI 幻灯片架构师</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#ff7e33', 
+                        'background-dark': '#0a0908', 
+                        'glass-bg': 'rgba(255, 126, 51, 0.05)',
+                        'glass-border': 'rgba(255, 126, 51, 0.2)',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans SC', 'ui-sans-serif', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :root { font-feature-settings: "cv02", "cv03", "cv04", "cv11"; }
+        body {
+            background-color: #0a0908;
+            color: #f5f5f5;
+            font-family: 'Inter', 'Noto Sans SC', sans-serif;
+            margin: 0; padding: 0;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        .glass {
+            background: rgba(18, 17, 16, 0.7);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 126, 51, 0.1);
+        }
+        .theme-mesh {
+            background: 
+                radial-gradient(at 0% 0%, rgba(255, 126, 51, 0.12) 0px, transparent 40%),
+                radial-gradient(at 100% 100%, rgba(255, 126, 51, 0.08) 0px, transparent 40%),
+                linear-gradient(rgba(255,126,51,0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,126,51,0.02) 1px, transparent 1px),
+                #0a0908;
+            background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        /* 侧边栏微型滚动条 */
+        .thin-scrollbar::-webkit-scrollbar { width: 3px; }
+        .thin-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .thin-scrollbar::-webkit-scrollbar-thumb { background: rgba(255,126,51,0.2); border-radius: 10px; }
+
+        .slide-content-text {
+            line-height: 1.8;
+            letter-spacing: 0.015em;
+        }
+        .slide-title-gradient {
+            background: linear-gradient(to bottom right, #FFFFFF, #FF7E33);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "pptxgenjs": "https://esm.sh/pptxgenjs@^4.0.1",
+    "jspdf": "https://esm.sh/jspdf@^4.0.0"
+  }
+}
+</script>
+</head>
+<body class="theme-mesh min-h-screen selection:bg-primary/40">
+    <div id="root"></div>
+</body>
+</html>
